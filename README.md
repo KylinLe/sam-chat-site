@@ -4,17 +4,29 @@
 
 **https://kylinle.github.io/sam-chat-site/**
 
-页面为纯 HTML / CSS / JS，无构建步骤、无第三方依赖、无配图与 logo、无边框与分隔线，以文字排版为主体，支持浅色与深色外观。
+页面为纯 HTML / CSS / JS，无构建步骤、无第三方依赖、无边框与分隔线，以文字排版为主体，支持浅色与深色外观；品牌 logo 与应用图标统一使用 `assets/app-icon.png`（由 `app-icon.jpg` 裁切圆角并转透明底）。
 
 ## 目录
 
 ```
-index.html        单页站点
-styles.css        全部样式（CSS 变量 + 响应式 + 深色模式）
-script.js         一键复制 SHA-256、页脚年份
-downloads/        公开下载的安装包与校验文件
-.nojekyll         关闭 Jekyll 处理
+index.html          单页站点
+styles.css          全部样式（CSS 变量 + 响应式 + 深色模式）
+script.js           一键复制 SHA-256、页脚年份
+site.webmanifest    Web App Manifest（名称与 192/512 图标）
+assets/
+  app-icon.png      512×512 透明圆角应用图标（导航 / Hero / 页脚 / manifest 512）
+  app-icon-192.png  192×192（manifest）
+favicon.ico         16/32/48 浏览器标签图标
+favicon-32.png      32×32 PNG 标签图标
+apple-touch-icon.png 180×180 iOS 主屏幕图标（白底）
+og-image.jpg        1200×630 分享卡片图（og:image / twitter:image）
+downloads/          公开下载的安装包与校验文件
+.nojekyll           关闭 Jekyll 处理
 ```
+
+## 更换应用图标
+
+图标源文件来自应用 `app-icon.jpg`（1024×1024，白底）。运行 `.workbuddy/tmp/site/make_assets.py` 可一次性重新生成：`assets/app-icon.png`、`assets/app-icon-192.png`、`favicon.ico`、`favicon-32.png`、`apple-touch-icon.png`、`og-image.jpg`。页面引用处共 4 个：`<head>` 的 icon/apple-touch-icon/manifest 与 og/twitter 图片，`body` 的导航 `.brand`、Hero `.hero-logo`、页脚 `.footer-icon`。
 
 ## 下载链接说明
 

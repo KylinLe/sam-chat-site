@@ -7,18 +7,33 @@
   <meta name="description" content="SAM Chat 是一款常驻 macOS 菜单栏的轻量 AI 聊天应用：按 ⌥Space 呼出原生 Liquid Glass 面板，使用自己的 API Key 直连 OpenAI 兼容模型服务。支持流式对话、联网搜索、Markdown 表格与多会话聊天记录。">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <meta property="og:type" content="website">
   <meta property="og:title" content="SAM Chat — smarter ai-agent for Mac">
   <meta property="og:description" content="常驻 macOS 菜单栏的轻量 AI 聊天应用。原生 Liquid Glass 面板，⌥Space 随时呼出，使用自己的 API Key 直连模型服务。">
   <meta property="og:url" content="https://kylinle.github.io/sam-chat-site/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:site_name" content="SAM Chat">
+  <meta property="og:image" content="https://kylinle.github.io/sam-chat-site/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="SAM Chat 应用图标与名称">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SAM Chat — smarter ai-agent for Mac">
+  <meta name="twitter:description" content="常驻 macOS 菜单栏的轻量 AI 聊天应用。原生 Liquid Glass 面板，⌥Space 随时呼出，使用自己的 API Key 直连模型服务。">
+  <meta name="twitter:image" content="https://kylinle.github.io/sam-chat-site/og-image.jpg">
 </head>
 <body>
 
 <header class="nav">
   <div class="container nav-inner">
-    <a class="brand" href="#top">SAM Chat</a>
+    <a class="brand" href="#top">
+      <img class="brand-icon" src="assets/app-icon.png" width="26" height="26" alt="">
+      <span>SAM Chat</span>
+    </a>
     <nav class="nav-links" aria-label="页面导航">
       <a href="#features">功能</a>
       <a href="#install">安装</a>
@@ -42,6 +57,7 @@
         v0.1.6 现已发布
         <span class="badge-arrow" aria-hidden="true">↗</span>
       </a>
+      <img class="hero-logo" src="assets/app-icon.png" width="96" height="96" alt="SAM Chat 应用图标">
       <h1>SAM Chat</h1>
       <p class="hero-tagline">smarter ai-agent for Mac</p>
       <p class="hero-desc">常驻 macOS 菜单栏的轻量 AI 聊天应用。点击状态栏图标，或按 <kbd>⌥Space</kbd> 呼出：一块原生 Liquid Glass 面板从菜单栏下方展开——不占 Dock、<span class="nw">不切换窗口</span>，把「随手问一句」变得更快、更顺手。</p>
@@ -260,6 +276,7 @@
 <footer class="footer">
   <div class="container footer-inner">
     <div class="footer-brand">
+      <img class="footer-icon" src="assets/app-icon.png" width="18" height="18" alt="" loading="lazy">
       <strong>SAM Chat</strong>
       <span>smarter ai-agent for Mac · 由 KylinLe 开发</span>
     </div>

@@ -1,7 +1,7 @@
 /* ==========================================================================
    SAM Chat — 产品主页
-   纯文字排版：无配图、无 logo、无边框、无分隔线、无光效、无阴影。
-   仅靠字号、字重、留白与两级底色建立层次。
+   以文字排版为主体：无配图、无边框、无分隔线、无入场动画。
+   品牌 logo 统一使用应用图标 assets/app-icon.png（透明圆角 PNG，浅色/深色通用）。
    ========================================================================== */
 
 :root {
@@ -25,6 +25,7 @@
   --accent: #2f5bff;
 
   --nav-bg: rgba(255, 255, 255, 0.86);
+  --logo-shadow: drop-shadow(0 16px 28px rgba(70, 92, 200, 0.22)) drop-shadow(0 2px 6px rgba(17, 18, 20, 0.1));
 
   --cta-bg: #111214;
   --cta-fg: #f6f6f7;
@@ -57,6 +58,7 @@
     --kbd-bg: rgba(255, 255, 255, 0.09);
 
     --nav-bg: rgba(11, 11, 13, 0.84);
+    --logo-shadow: drop-shadow(0 18px 34px rgba(76, 110, 255, 0.26));
 
     --cta-bg: #16171a;
     --cta-fg: #f5f5f7;
@@ -198,11 +200,21 @@ kbd {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   text-decoration: none;
   white-space: nowrap;
+}
+
+.brand-icon {
+  display: block;
+  width: 26px;
+  height: 26px;
+  flex: none;
 }
 
 .nav-links {
@@ -260,7 +272,7 @@ kbd {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 34px;
+  margin-bottom: 30px;
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--text-2);
@@ -282,6 +294,16 @@ kbd {
 .badge-arrow {
   font-size: 0.78rem;
   color: var(--text-3);
+}
+
+.hero-logo {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 0 0 26px;
+  filter: var(--logo-shadow);
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 h1 {
@@ -863,8 +885,16 @@ code {
 .footer-brand {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   gap: 6px 14px;
+}
+
+.footer-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin-right: -4px;
 }
 
 .footer-brand strong {
@@ -971,7 +1001,18 @@ code {
   }
 
   .hero {
-    padding: 76px 0 80px;
+    padding: 72px 0 80px;
+  }
+
+  .hero-logo {
+    width: 84px;
+    height: 84px;
+    margin-bottom: 22px;
+  }
+
+  .brand-icon {
+    width: 24px;
+    height: 24px;
   }
 
   .section {
